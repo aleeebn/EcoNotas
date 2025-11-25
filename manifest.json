@@ -1,0 +1,13 @@
+{
+  "name": "EcoNotas",
+  "short_name": "Notas",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#e8f5e9",
+  "theme_color": "#388e3c",
+  "icons": [{
+    "src": "icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}

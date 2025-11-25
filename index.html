@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoNotas</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>EcoNotas</h1>
+
+  <input type="email" id="email" placeholder="Correo">
+  <input type="password" id="password" placeholder="Contraseña">
+  <button onclick="login()">Iniciar sesión</button>
+
+  <textarea id="nota" placeholder="Escribe tu nota..."></textarea>
+  <button onclick="guardarNota()">Guardar Nota</button>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore.js"></script>
+
+  <!-- Tu lógica como módulo -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
